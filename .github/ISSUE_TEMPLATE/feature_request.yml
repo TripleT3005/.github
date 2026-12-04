@@ -1,0 +1,27 @@
+name: Idea or feature request / Idee oder Wunsch
+description: Suggest something new or an improvement / Etwas Neues oder eine Verbesserung vorschlagen
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please write in English or German. / Bitte auf Englisch oder Deutsch schreiben.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea / Idee
+      description: What should be added or changed? / Was soll dazukommen oder sich ändern?
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: What for? / Wofür?
+      description: Which problem does it solve, or when would you use it? / Welches Problem löst es, oder wann würdest du es nutzen?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives / Alternativen
+      description: How do you handle it today? / Wie löst du es heute?
