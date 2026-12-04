@@ -13,7 +13,7 @@ Default community files for the public repositories of TripleT3005. GitHub uses 
 | `SECURITY.md` | How to report a security vulnerability privately |
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | Form for bug reports |
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | Form for ideas and feature requests |
-| `.github/ISSUE_TEMPLATE/config.yml` | Turns off issues without a form and adds links for security reports and questions |
+| `.github/ISSUE_TEMPLATE/config.yml` | Turns off issues without a form for others and adds a link for questions |
 | `.github/pull_request_template.md` | Structure for pull request descriptions |
 
 ### How it works
@@ -37,7 +37,7 @@ Standarddateien für die Zusammenarbeit in den öffentlichen Repositorys von Tri
 | `SECURITY.md` | Wie man eine Sicherheitslücke vertraulich meldet |
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | Formular für Fehlerberichte |
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | Formular für Ideen und Wünsche |
-| `.github/ISSUE_TEMPLATE/config.yml` | Schaltet Issues ohne Formular ab und ergänzt Links für Sicherheitsmeldungen und Fragen |
+| `.github/ISSUE_TEMPLATE/config.yml` | Schaltet Issues ohne Formular für andere ab und ergänzt einen Link für Fragen |
 | `.github/pull_request_template.md` | Aufbau von Pull-Request-Beschreibungen |
 
 ### Funktionsweise
