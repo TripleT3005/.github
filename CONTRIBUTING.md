@@ -26,7 +26,7 @@ Please write in English or German.
 
 ### Translations
 
-Projects with several languages keep their texts in files such as `lang/<code>.lang`. You are welcome to add or correct a language you speak well. Please do not use machine translation without checking the result.
+Projects with several languages keep their texts in files such as `lang/<code>.lang`. Some of them were translated by AI, which the header of the file says. You are welcome to check or correct a language you speak well; after a check, add your GitHub name under "Reviewed by" in the header. New languages are welcome too, also as AI translations, as long as the header says so.
 
 ### Please note
 
@@ -59,7 +59,7 @@ Bitte auf Englisch oder Deutsch schreiben.
 
 ### Übersetzungen
 
-Projekte mit mehreren Sprachen haben ihre Texte in Dateien wie `lang/<code>.lang`. Du kannst gern eine Sprache ergänzen oder korrigieren, die du gut beherrschst. Maschinelle Übersetzungen bitte nicht ungeprüft übernehmen.
+Projekte mit mehreren Sprachen haben ihre Texte in Dateien wie `lang/<code>.lang`. Manche davon sind per KI übersetzt, das steht im Kopf der Datei. Du kannst gern eine Sprache prüfen oder korrigieren, die du gut beherrschst; nach der Prüfung trägst du deinen GitHub-Namen im Kopf unter „Reviewed by“ ein. Neue Sprachen sind ebenfalls willkommen, auch als KI-Übersetzung, solange der Kopf das angibt.
 
 ### Bitte beachten
 
