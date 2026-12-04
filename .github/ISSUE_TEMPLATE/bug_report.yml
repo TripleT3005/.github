@@ -1,0 +1,49 @@
+name: Bug report / Fehlerbericht
+description: Something does not work as expected / Etwas funktioniert nicht wie erwartet
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please write in English or German. Do not report security vulnerabilities here, see the [security policy](https://github.com/TripleT3005/.github/blob/main/SECURITY.md) instead.
+
+        Bitte auf Englisch oder Deutsch schreiben. Sicherheitslücken bitte nicht hier melden, sondern wie in der [Sicherheitsrichtlinie](https://github.com/TripleT3005/.github/blob/main/SECURITY.md#deutsch) beschrieben.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened? / Was ist passiert?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Schritte zum Nachstellen
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? / Was hast du erwartet?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: If the project has versions / Falls das Projekt Versionen hat
+      placeholder: e.g. / z. B. 1.2.0
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / Umgebung
+      description: Operating system, browser or device, if relevant / Betriebssystem, Browser oder Gerät, falls relevant
+      placeholder: e.g. / z. B. Windows 11 24H2
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or screenshots / Logs oder Screenshots
+      description: Please remove personal data first / Bitte vorher persönliche Daten entfernen
