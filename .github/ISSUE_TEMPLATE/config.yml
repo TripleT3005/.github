@@ -3,6 +3,3 @@ contact_links:
   - name: Questions and chat / Fragen und Austausch
     url: https://discord.gg/VE6a3SNNuD
     about: Ask questions and talk about the projects on Discord / Fragen stellen und über die Projekte reden auf Discord
-  - name: Report a security vulnerability / Sicherheitslücke melden
-    url: https://github.com/TripleT3005/.github/blob/main/SECURITY.md
-    about: Report privately, not as an issue / Vertraulich melden, nicht als Issue
