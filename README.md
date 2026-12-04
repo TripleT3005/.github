@@ -10,6 +10,9 @@ Default community files for the public repositories of TripleT3005. GitHub uses 
 
 | File | Purpose |
 |---|---|
+| `CODE_OF_CONDUCT.md` | Code of conduct, [Contributor Covenant 3.0](https://www.contributor-covenant.org/version/3/0/) in the official English and German versions |
+| `CONTRIBUTING.md` | How to contribute |
+| `SUPPORT.md` | Where to get help |
 | `SECURITY.md` | How to report a security vulnerability privately |
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | Form for bug reports |
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | Form for ideas and feature requests |
@@ -24,7 +27,7 @@ Shared workflow actions and scripts live in [TripleT3005/TripleT3005](https://gi
 
 ### License
 
-[MIT](LICENSE) © TripleT3005
+[MIT](LICENSE) © TripleT3005, except `CODE_OF_CONDUCT.md`: Contributor Covenant by the Organization for Ethical Source, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Deutsch
 
@@ -34,6 +37,9 @@ Standarddateien für die Zusammenarbeit in den öffentlichen Repositorys von Tri
 
 | Datei | Zweck |
 |---|---|
+| `CODE_OF_CONDUCT.md` | Verhaltenskodex, [Contributor Covenant 3.0](https://www.contributor-covenant.org/version/3/0/de/) in der offiziellen englischen und deutschen Fassung |
+| `CONTRIBUTING.md` | Wie man mitwirkt |
+| `SUPPORT.md` | Wo es Hilfe gibt |
 | `SECURITY.md` | Wie man eine Sicherheitslücke vertraulich meldet |
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | Formular für Fehlerberichte |
 | `.github/ISSUE_TEMPLATE/feature_request.yml` | Formular für Ideen und Wünsche |
@@ -48,4 +54,4 @@ Gemeinsame Workflow-Actions und Skripte liegen in [TripleT3005/TripleT3005](http
 
 ### Lizenz
 
-[MIT](LICENSE) © TripleT3005
+[MIT](LICENSE) © TripleT3005, außer `CODE_OF_CONDUCT.md`: Contributor Covenant der Organization for Ethical Source, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
