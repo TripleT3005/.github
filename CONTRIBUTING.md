@@ -17,7 +17,7 @@ Please write in English or German.
 ### Pull requests
 
 1. For larger changes, open an issue first so we can agree on the approach before you put work into it.
-2. Fork the repository and create a branch for your change.
+2. Fork the repository and create a branch for your change from `dev`, or from `main` if the repository has no `dev` branch. Open the pull request against that branch: `main` only receives releases.
 3. Keep one topic per pull request.
 4. Follow the existing code style and the `.editorconfig` of the repository. Identifiers, comments and commit messages are in English.
 5. Build and test the project as described in the section **Build** of its README.
@@ -50,7 +50,7 @@ Bitte auf Englisch oder Deutsch schreiben.
 ### Pull Requests
 
 1. Bei größeren Änderungen bitte zuerst ein Issue erstellen, damit wir den Weg abstimmen, bevor du Arbeit hineinsteckst.
-2. Das Repository forken und für die Änderung einen Branch anlegen.
+2. Das Repository forken und für die Änderung einen Branch von `dev` anlegen, oder von `main`, wenn das Repository keinen `dev`-Branch hat. Den Pull Request gegen diesen Branch stellen: `main` bekommt nur Releases.
 3. Ein Thema pro Pull Request.
 4. Den vorhandenen Code-Stil und die `.editorconfig` des Repositorys beachten. Bezeichner, Kommentare und Commit-Nachrichten sind auf Englisch.
 5. Das Projekt bauen und testen, wie im Abschnitt **Bauen** der README beschrieben.
